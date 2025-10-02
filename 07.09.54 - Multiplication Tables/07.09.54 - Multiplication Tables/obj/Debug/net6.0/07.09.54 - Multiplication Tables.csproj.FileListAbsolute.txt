@@ -1,0 +1,15 @@
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.54 - Multiplication Tables\07.09.54 - Multiplication Tables\bin\Debug\net6.0\07.09.54 - Multiplication Tables.exe
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.54 - Multiplication Tables\07.09.54 - Multiplication Tables\bin\Debug\net6.0\07.09.54 - Multiplication Tables.deps.json
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.54 - Multiplication Tables\07.09.54 - Multiplication Tables\bin\Debug\net6.0\07.09.54 - Multiplication Tables.runtimeconfig.json
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.54 - Multiplication Tables\07.09.54 - Multiplication Tables\bin\Debug\net6.0\07.09.54 - Multiplication Tables.dll
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.54 - Multiplication Tables\07.09.54 - Multiplication Tables\bin\Debug\net6.0\07.09.54 - Multiplication Tables.pdb
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.54 - Multiplication Tables\07.09.54 - Multiplication Tables\obj\Debug\net6.0\07.09.54 - Multiplication Tables.csproj.AssemblyReference.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.54 - Multiplication Tables\07.09.54 - Multiplication Tables\obj\Debug\net6.0\07.09.54 - Multiplication Tables.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.54 - Multiplication Tables\07.09.54 - Multiplication Tables\obj\Debug\net6.0\07.09.54 - Multiplication Tables.AssemblyInfoInputs.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.54 - Multiplication Tables\07.09.54 - Multiplication Tables\obj\Debug\net6.0\07.09.54 - Multiplication Tables.AssemblyInfo.cs
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.54 - Multiplication Tables\07.09.54 - Multiplication Tables\obj\Debug\net6.0\07.09.54 - Multiplication Tables.csproj.CoreCompileInputs.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.54 - Multiplication Tables\07.09.54 - Multiplication Tables\obj\Debug\net6.0\07.09.54 - Multiplication Tables.dll
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.54 - Multiplication Tables\07.09.54 - Multiplication Tables\obj\Debug\net6.0\refint\07.09.54 - Multiplication Tables.dll
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.54 - Multiplication Tables\07.09.54 - Multiplication Tables\obj\Debug\net6.0\07.09.54 - Multiplication Tables.pdb
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.54 - Multiplication Tables\07.09.54 - Multiplication Tables\obj\Debug\net6.0\07.09.54 - Multiplication Tables.genruntimeconfig.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\07.09.54 - Multiplication Tables\07.09.54 - Multiplication Tables\obj\Debug\net6.0\ref\07.09.54 - Multiplication Tables.dll
